@@ -54,25 +54,6 @@ Dense layers with a Softmax activation function to output the final digit probab
 
 ---
 
-## How to Run the Project
-**Clone the repository:**
-
-git clone [https://github.com/mtandrita/Digit_Recognizer/](https://github.com/mtandrita/Digit_Recognizer/)
-cd Digit_Recognizer
-
-**Install dependencies:**
-
-pip install pandas numpy tensorflow matplotlib seaborn
-
-**Download the data:**
-
-Go to the Kaggle Digit Recognizer competition page.
-
-Download train.csv and test.csv.
-
-Place these files in your project directory.
-
-Run the Jupyter Notebook or Python script to execute the code.
 
 ## Acknowledgments
 This project was built using data from the Kaggle Digit Recognizer competition. Special thanks to the Kaggle community for providing a platform and a benchmark problem to practice machine learning skills.
